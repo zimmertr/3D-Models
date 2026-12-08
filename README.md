@@ -1,5 +1,7 @@
 # 3D Models
 
+<img src="docs/images/icon.svg" alt="" width="96">
+
 ## Summary
 
 A collection of 3D models I've designed and created with my 3D printer.
